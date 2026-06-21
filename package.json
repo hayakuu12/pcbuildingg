@@ -1,0 +1,24 @@
+{
+  "name": "pcbuilding",
+  "version": "1.0.0",
+  "description": "Application e-commerce de vente et configuration de composants PC, développée en PHP / MySQL avec WampServer.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hayakuu12/pfe.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hayakuu12/pfe/issues"
+  },
+  "homepage": "https://github.com/hayakuu12/pfe#readme",
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}
